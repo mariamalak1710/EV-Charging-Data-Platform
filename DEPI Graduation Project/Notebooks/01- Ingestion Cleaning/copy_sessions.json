@@ -1,0 +1,71 @@
+{
+    "name": "Copy data1",
+    "type": "Copy",
+    "dependsOn": [],
+    "policy": {
+        "timeout": "0.12:00:00",
+        "retry": 0,
+        "retryIntervalInSeconds": 30,
+        "secureOutput": false,
+        "secureInput": false
+    },
+    "typeProperties": {
+        "source": {
+            "type": "BinarySource",
+            "storeSettings": {
+                "type": "AzureBlobStorageReadSettings",
+                "recursive": true
+            },
+            "formatSettings": {
+                "type": "BinaryReadSettings",
+                "compressionProperties": {
+                    "type": "ZipDeflateReadSettings"
+                }
+            },
+            "datasetSettings": {
+                "annotations": [],
+                "type": "Binary",
+                "typeProperties": {
+                    "location": {
+                        "type": "HttpServerLocation"
+                    },
+                    "compression": {
+                        "type": "ZipDeflate"
+                    }
+                },
+                "externalReferences": {
+                    "connection": "9c4884b7-058b-4f9d-93a7-9cdf72ed0f1d"
+                }
+            }
+        },
+        "sink": {
+            "type": "BinarySink",
+            "storeSettings": {
+                "type": "AzureBlobStorageWriteSettings"
+            },
+            "datasetSettings": {
+                "annotations": [],
+                "linkedService": {
+                    "name": "Lakehouse_1",
+                    "properties": {
+                        "annotations": [],
+                        "type": "Lakehouse",
+                        "typeProperties": {
+                            "workspaceId": "6e25c6fb-ebc0-47bd-8de7-8c983e5a1916",
+                            "artifactId": "bb8f1480-3b4e-43be-9d2a-3352bd88ac3b",
+                            "rootFolder": "Files"
+                        }
+                    }
+                },
+                "type": "Binary",
+                "typeProperties": {
+                    "location": {
+                        "type": "LakehouseLocation",
+                        "folderPath": "sessions"
+                    }
+                }
+            }
+        },
+        "enableStaging": false
+    }
+}

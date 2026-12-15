@@ -1,0 +1,61 @@
+# =====================================================
+# DATA EXCLUSIONS & EXCEPTIONS (GitHub limit: 100 MB/file)
+# =====================================================
+Raw_data/
+*.csv
+*.csv.gz
+*.parquet
+
+# Allow compressed Star Schema tables
+!compressed_tables/
+!compressed_tables/*.csv.gz
+
+# ⚠️ لو أي ملف مضغوط جوه compressed_tables مساحته لسه أكبر من 100 ميجا
+# شيل علامة الـ # من السطر اللي تحت واكتب اسمه عشان GitHub ميرفضش الرفع:
+# compressed_tables/dataset_final_session.csv.gz
+
+# =====================================================
+# PYTHON & VIRTUAL ENVIRONMENTS
+# =====================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+env/
+ENV/
+
+# =====================================================
+# JUPYTER & IDEs
+# =====================================================
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+.idea/
+.vscode/
+*.iml
+
+# =====================================================
+# SPARK, LOGS & SECRETS
+# =====================================================
+spark-warehouse/
+metastore_db/
+derby.log
+*.log
+*.tmp
+.env
+*.env
+secrets.json
+credentials.json
+
+# =====================================================
+# OS FILES
+# =====================================================
+Thumbs.db
+Desktop.ini
+.DS_Store
+compressed_tables/dataset_final_session.csv.gz
+compressed_tables/dm_fact_session.csv.gz
