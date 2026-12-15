@@ -15,6 +15,11 @@ An end-to-end Data Engineering and Dimensional Modeling graduation project built
 
 ---
 
+### ☁️ External Download Links for Large Tables (>100 MB)
+Due to GitHub's 100 MB single-file size limit, the two largest compressed Star Schema tables (`dataset_final_session.csv.gz` — 243 MB, and `dm_fact_session.csv.gz` — 336 MB) are hosted externally on Google Drive:
+
+* 📦 **[Download Large Compressed Tables (Google Drive)]( https://drive.google.com/drive/folders/1m6i0UQY5qyx9hz9RbkMeeX2eYm0DXNUJ )**
+
 ## 📂 Repository Structure
 
 ```text
@@ -28,7 +33,3 @@ DEPI Graduation Project/
 ├── .gitignore               # Git rules excluding multi-GB raw data, caches, and environment files
 └── README.md                # Project documentation
 
-### ☁️ External Download Links for Large Tables (>100 MB)
-Due to GitHub's 100 MB single-file size limit, the two largest compressed Star Schema tables (`dataset_final_session.csv.gz` — 243 MB, and `dm_fact_session.csv.gz` — 336 MB) are hosted externally on Google Drive:
-
-* 📦 **[Download Large Compressed Tables (Google Drive)]( https://drive.google.com/drive/folders/1m6i0UQY5qyx9hz9RbkMeeX2eYm0DXNUJ )**
